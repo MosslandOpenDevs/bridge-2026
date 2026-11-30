@@ -39,6 +39,7 @@ const securityHeaders = [
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  images: { unoptimized: true },
   transpilePackages: ["@oracle/core"],
   // deploy.sh builds into a throwaway dir (NEXT_DIST_DIR=.next.new) and swaps
   // it over the live .next only after `next build` succeeds -- `next build`
