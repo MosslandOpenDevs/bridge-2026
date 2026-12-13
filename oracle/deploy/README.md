@@ -538,3 +538,7 @@ deliberates it. **This re-opens recurring LLM spend** — five calls per
 deliberation — which is what the fingerprint dedupe was written to stop. Decide
 the policy before reaching for it; `GET /api/llm/usage` (admin) is how to see
 what it actually costs, rather than estimating.
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (selected deployment notes revised in September 2026) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)

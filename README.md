@@ -472,3 +472,7 @@ See the [`LICENSE`](LICENSE) file for full terms.
 ---
 
 © 2025, 2026 MOSSLAND
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (selected revisions since September 2026) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)

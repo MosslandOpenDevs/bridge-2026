@@ -268,3 +268,7 @@ Business Source License (BUSL 1.1)
 ---
 
 © 2025, 2026 MOSSLAND. ALL RIGHTS RESERVED.
+
+---
+
+작성 방식: **AI 보조 · 사람 검토** (2026년 9월 이후 운영 방향 안내 수정분) · [AI 생성 콘텐츠 표시 정책 v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)

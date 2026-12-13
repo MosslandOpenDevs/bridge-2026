@@ -471,3 +471,7 @@ NEXT_PUBLIC_API_URL=         # 비워두면 상대 경로 사용 (nginx 프록�
 ### 라이선스
 
 BUSL 1.1
+
+---
+
+작성 방식: **AI 보조 · 사람 검토** (2026년 9월 이후 진행 상황 안내 수정분) · [AI 생성 콘텐츠 표시 정책 v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)

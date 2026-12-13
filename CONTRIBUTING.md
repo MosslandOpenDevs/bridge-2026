@@ -106,3 +106,7 @@ them, so renaming one means updating the server's configuration in the same
 change. The separate `public-identifiers` check is not part of that gate.
 
 `main` deploys. A merge is a production release.
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (contributor guidance revised in September 2026) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)

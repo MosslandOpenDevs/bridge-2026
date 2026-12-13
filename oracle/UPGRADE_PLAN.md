@@ -789,3 +789,7 @@ CHATTER_INTERVAL_MAX=15000  # 15초
 ---
 
 **총 예상 시간**: 약 38시간
+
+---
+
+작성 방식: **AI 보조 · 사람 검토** (2026년 9월에 추가한 계획 상태 안내) · [AI 생성 콘텐츠 표시 정책 v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
