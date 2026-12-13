@@ -120,3 +120,7 @@ Reconcile on boot: for any proposal with an `onchainId`, compare the on-chain
 tally with the local one and log a divergence rather than silently trusting
 either side. Do not make a user-facing request wait on a transaction; a failed
 mirror must never fail a vote that has already been accepted.
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (the September 2026 on-chain status update) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)

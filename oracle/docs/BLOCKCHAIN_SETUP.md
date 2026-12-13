@@ -443,3 +443,7 @@ Error: Address is not a MOC holder
 2. **역할 관리**: 컨트랙트 역할은 신뢰할 수 있는 계정에만 부여하세요
 3. **테스트넷 우선**: 메인넷 배포 전 테스트넷에서 충분히 검증하세요
 4. **감사**: 프로덕션 전 스마트 컨트랙트 보안 감사를 권장합니다
+
+---
+
+작성 방식: **AI 보조 · 사람 검토** (2026년 9월 이후 운영 방향 안내 수정분) · [AI 생성 콘텐츠 표시 정책 v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
